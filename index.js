@@ -1,6 +1,6 @@
 // index.js
-const express = require('express');
-const { Client, GatewayIntentBits } = require('discord.js');
+import express from 'express';
+import { Client, GatewayIntentBits } from 'discord.js';
 const app = express();
 app.get('/', (req, res) => res.send('Bot is alive!'));
 app.listen(3000, () => console.log('Keep-alive webserver running.'));
